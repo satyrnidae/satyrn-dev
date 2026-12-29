@@ -1,0 +1,10 @@
+.download-box {
+    background-image: url('/assets/icons/zip.png');
+    background-size: 50% 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.spacer {
+    height: 2em;
+}
