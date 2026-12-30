@@ -1,8 +1,63 @@
+body {
+    position: static;
+    overflow-y: scroll;
+
+    background: #0d0d0d;
+    color: #e6d9e6;
+
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.content {
+    padding: 1em 4em 4em 4em;
+    position: static;
+    transform: none;
+    width: auto;
+}
+
 .download-box {
-    background-image: url('/assets/icons/zip.png');
+    flex: 0 0 16rem;
+    display: flex;
     background-size: 50% 50%;
     background-position: center;
     background-repeat: no-repeat;
+    width: 16rem;
+    height: 16rem;
+    align-self: center;
+    background-image: url('https://satyrn.dev/assets/icons/question.png');
+}
+
+.zip-file {
+    background-image: url('https://satyrn.dev/assets/icons/zip.png');
+}
+
+.lrc-file {
+    background-image: url('https://satyrn.dev/assets/icons/txt.png');
+}
+
+.elrc-file {
+    background-image: url('https://satyrn.dev/assets/icons/txt.png');
+}
+
+.download-box:before {
+    content: '';
+    display: block;
+    padding-top: 100%;
+}
+
+.download-box:hover {
+    background-color: #1a1a1a;
+    border-radius: 0.25em;
+    box-shadow: 0px 0px 0.5em #3f3f3f;
+}
+
+.download-box > span {
+    align-self: self-end;
+    width: 100%;
+    text-align: center;
+    font-size: medium;
+    padding-bottom: 0.5em;
 }
 
 .spacer {
